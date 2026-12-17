@@ -1,0 +1,15 @@
+.exercise-card{display:flex;flex-direction:column;gap:8px;min-width:0}
+.exercise-card h3{margin:0}
+.exercise-card p{color:var(--muted);line-height:1.5;margin:0}
+.exercise-card small{color:var(--orange)}
+.exercise-meta{color:var(--muted);font-size:13px;margin:2px 0}
+.exercise-card .text-button{align-self:flex-start;margin-top:auto}
+.exercise-detail{margin-bottom:16px}
+.exercise-detail h2{margin:8px 0}
+.exercise-detail p{line-height:1.6}
+.exercise-detail #detail-demo{max-width:560px;margin:14px 0}
+.exercise-detail ol,.exercise-detail ul{padding-left:22px;line-height:1.65}
+.exercise-detail .grid{margin-top:14px}
+.exercise-card .exercise-demo{margin:4px 0}
+.search-row select{min-width:135px}
+@media(max-width:900px){.search-row select{min-width:0}}

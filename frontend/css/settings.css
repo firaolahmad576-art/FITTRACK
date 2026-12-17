@@ -1,0 +1,11 @@
+.settings-grid{align-items:start}
+.settings-grid article{display:grid;gap:12px}
+.settings-grid article h2{margin-top:0}
+.settings-equipment{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:10px}
+.settings-equipment label,.settings-toggle{display:flex;align-items:center;gap:8px;color:var(--muted)}
+.settings-equipment input,.settings-toggle input{accent-color:var(--orange)}
+.settings-grid input[type=text],.settings-grid input:not([type]),.settings-grid select{width:100%;background:#101010;border:1px solid var(--border);border-radius:9px;color:var(--text);padding:11px}
+.settings-grid .button{width:fit-content;margin-right:8px}
+.settings-grid input[type=file]{padding:10px}
+.settings-save{grid-column:1/-1}
+@media(max-width:600px){.settings-equipment{grid-template-columns:1fr}}

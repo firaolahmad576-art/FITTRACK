@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.*
+!.env.example
+coverage/
+dist/
+npm-debug.log*
+.DS_Store
+*.sqlite
+*.sqlite3
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3

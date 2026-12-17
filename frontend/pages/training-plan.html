@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>My Training Plan | FITTRACK</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/training-plan.css">
+</head>
+<body>
+  <main class="main-content plan-page">
+    <div class="page-head">
+      <div><p class="muted">BUILT AROUND YOUR ROUTINE</p><h1>My training plan</h1><p id="plan-date-range" class="muted"></p></div>
+      <button id="regenerate-plan" class="button secondary" type="button">Regenerate plan</button>
+    </div>
+    <p id="plan-message" class="form-error" role="alert"></p>
+    <section id="plan-overview" class="card plan-overview"></section>
+    <section id="plan-schedule" class="plan-schedule" aria-live="polite"></section>
+  </main>
+  <script src="/js/i18n.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/utils.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="/js/training-plan.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Recovery | FITTRACK</title>
+  <link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/recovery.css">
+</head>
+<body>
+  <main class="main-content">
+    <div class="page-head"><div><p class="muted">TRAIN SMARTER</p><h1>Muscle Recovery</h1><p class="muted">Recovery estimates are guidance, not medical advice.</p></div></div>
+    <section class="card recovery-map-card">
+      <h2>Muscle map</h2><p class="muted">Select a muscle group to see the latest training and recovery estimate.</p>
+      <div class="recovery-legend">
+        <span><i class="untrained"></i>Not trained recently</span><span><i class="recovering"></i>Recovering</span>
+        <span><i class="ready"></i>Recovered</span><span><i class="fatigued"></i>Fatigue reported</span>
+      </div>
+      <div class="body-maps">
+        <div class="body-map"><h3>Front</h3>
+          <svg viewBox="0 0 180 360" role="group" aria-label="Front muscle map">
+            <circle class="body-outline" cx="90" cy="30" r="19"/>
+            <path class="body-outline" d="M66 54 Q90 45 114 54 L126 119 L116 173 L111 222 L107 346 L89 346 L82 232 L74 346 L56 346 L62 222 L56 173 L47 119 Z M66 60 L34 72 L18 158 L31 163 L52 111 M114 60 L146 72 L162 158 L149 163 L128 111"/>
+            <g class="muscle-region" data-muscle="Shoulders" role="button" tabindex="0" aria-label="Shoulders"><ellipse cx="54" cy="66" rx="14" ry="12"/><ellipse cx="126" cy="66" rx="14" ry="12"/></g>
+            <g class="muscle-region" data-muscle="Chest" role="button" tabindex="0" aria-label="Chest"><path d="M66 72 Q90 63 114 72 L110 104 Q90 115 70 104 Z"/></g>
+            <g class="muscle-region" data-muscle="Biceps" role="button" tabindex="0" aria-label="Biceps"><ellipse cx="34" cy="99" rx="9" ry="22"/><ellipse cx="146" cy="99" rx="9" ry="22"/></g>
+            <g class="muscle-region" data-muscle="Core" role="button" tabindex="0" aria-label="Core"><path d="M73 109 L107 109 L104 161 L76 161 Z"/></g>
+            <g class="muscle-region" data-muscle="Quadriceps" role="button" tabindex="0" aria-label="Quadriceps"><path d="M62 174 L86 174 L83 218 L64 218 Z M94 174 L118 174 L115 218 L97 218 Z"/></g>
+            <g class="muscle-region" data-muscle="Calves" role="button" tabindex="0" aria-label="Calves"><path d="M59 236 L79 236 L76 283 L58 283 Z M101 236 L121 236 L122 283 L104 283 Z"/></g>
+          </svg>
+        </div>
+        <div class="body-map"><h3>Back</h3>
+          <svg viewBox="0 0 180 360" role="group" aria-label="Back muscle map">
+            <circle class="body-outline" cx="90" cy="30" r="19"/>
+            <path class="body-outline" d="M66 54 Q90 45 114 54 L126 119 L116 173 L111 222 L107 346 L89 346 L82 232 L74 346 L56 346 L62 222 L56 173 L47 119 Z M66 60 L34 72 L18 158 L31 163 L52 111 M114 60 L146 72 L162 158 L149 163 L128 111"/>
+            <g class="muscle-region" data-muscle="Shoulders" role="button" tabindex="0" aria-label="Shoulders"><ellipse cx="54" cy="66" rx="14" ry="12"/><ellipse cx="126" cy="66" rx="14" ry="12"/></g>
+            <g class="muscle-region" data-muscle="Back" role="button" tabindex="0" aria-label="Back"><path d="M70 69 L110 69 L106 130 L90 147 L74 130 Z"/></g>
+            <g class="muscle-region" data-muscle="Triceps" role="button" tabindex="0" aria-label="Triceps"><ellipse cx="34" cy="100" rx="9" ry="22"/><ellipse cx="146" cy="100" rx="9" ry="22"/></g>
+            <g class="muscle-region" data-muscle="Glutes" role="button" tabindex="0" aria-label="Glutes"><path d="M63 139 Q90 130 117 139 L112 168 L68 168 Z"/></g>
+            <g class="muscle-region" data-muscle="Hamstrings" role="button" tabindex="0" aria-label="Hamstrings"><path d="M62 173 L86 173 L83 218 L64 218 Z M94 173 L118 173 L115 218 L97 218 Z"/></g>
+            <g class="muscle-region" data-muscle="Calves" role="button" tabindex="0" aria-label="Calves"><path d="M59 236 L79 236 L76 283 L58 283 Z M101 236 L121 236 L122 283 L104 283 Z"/></g>
+          </svg>
+        </div>
+      </div>
+      <p id="muscle-detail" class="muted" aria-live="polite">Choose a highlighted muscle group.</p>
+    </section>
+    <section class="grid two recovery-panels">
+      <article class="card"><h2>Recovery status</h2><div id="recovery-status"></div></article>
+      <article class="card">
+        <h2>Fatigue check-in</h2>
+        <form id="checkin-form" class="grid">
+          <label class="field">How do you feel?<select name="status"><option>Feeling recovered</option><option>A little fatigued</option><option>Very fatigued</option><option>Experiencing discomfort</option></select></label>
+          <label class="field">Soreness<select name="soreness"><option>None</option><option>Light</option><option>Moderate</option><option>High</option></select></label>
+          <fieldset class="muscle-checkin"><legend>Affected muscles (optional)</legend><div class="checkin-muscles">
+            <label><input type="checkbox" name="muscles" value="Chest">Chest</label><label><input type="checkbox" name="muscles" value="Back">Back</label>
+            <label><input type="checkbox" name="muscles" value="Shoulders">Shoulders</label><label><input type="checkbox" name="muscles" value="Biceps">Biceps</label>
+            <label><input type="checkbox" name="muscles" value="Triceps">Triceps</label><label><input type="checkbox" name="muscles" value="Quadriceps">Quadriceps</label>
+            <label><input type="checkbox" name="muscles" value="Hamstrings">Hamstrings</label><label><input type="checkbox" name="muscles" value="Glutes">Glutes</label>
+            <label><input type="checkbox" name="muscles" value="Calves">Calves</label><label><input type="checkbox" name="muscles" value="Core">Core</label>
+          </div></fieldset>
+          <label class="field">Notes<textarea name="notes" rows="3"></textarea></label>
+          <p id="checkin-error" class="form-error" role="alert"></p><button class="button primary" type="submit">Save check-in</button>
+        </form>
+      </article>
+    </section>
+    <section class="card" style="margin-top:16px"><h2>Adaptive suggestion</h2><p id="suggestion" class="muted"></p></section>
+  </main>
+  <script src="/js/i18n.js"></script><script src="/js/api.js"></script><script src="/js/app.js"></script><script src="/js/recovery.js"></script>
+</body>
+</html>

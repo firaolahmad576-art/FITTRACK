@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard | FITTRACK</title><link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/dashboard.css"></head>
+<body>
+  <main class="main-content">
+    <div class="page-head"><div><p class="muted" id="today"></p><h1 id="welcome">Your dashboard</h1><p id="fitness-level" class="muted"></p></div><a class="button secondary" href="/pages/workouts.html">Log an outside workout</a></div>
+    <section id="today-workout" class="card today-workout" aria-live="polite"></section>
+    <section class="grid three dashboard-stats" id="stats"></section>
+    <div class="grid two dashboard-sections">
+      <section class="card"><div class="section-heading"><h2>Weekly activity</h2><a href="/pages/statistics.html">Statistics</a></div><div id="weekly-chart"></div></section>
+      <section class="card"><div class="section-heading"><h2>Upcoming sessions</h2><a href="/pages/training-plan.html">My plan</a></div><div id="upcoming"></div></section>
+      <section class="card"><div class="section-heading"><h2>Recent workouts</h2><a href="/pages/history.html">History</a></div><div id="recent"></div></section>
+      <section class="card"><div class="section-heading"><h2>Recovery status</h2><a href="/pages/recovery.html">Details</a></div><p id="recovery-summary" class="muted">Loading recovery data…</p></section>
+      <section class="card quick-links"><h2>Keep moving</h2><a href="/pages/calendar.html">Open calendar</a><a href="/pages/exercise-library.html">Explore exercises</a><a href="/pages/recovery.html">Check muscle recovery</a><a href="/pages/ai-coach.html">Ask the FITTRACK coach</a></section>
+    </div>
+  </main>
+  <script src="/js/i18n.js"></script><script src="/js/api.js"></script><script src="/js/utils.js"></script><script src="/js/app.js"></script><script src="/js/dashboard.js"></script>
+</body>
+</html>

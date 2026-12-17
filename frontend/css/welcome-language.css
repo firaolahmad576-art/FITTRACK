@@ -1,0 +1,5 @@
+.welcome-shell{position:relative}
+.welcome-top{position:absolute;right:8vw;top:24px;z-index:1}
+.welcome-top label{display:grid;gap:4px;color:var(--muted);font-size:12px}
+.welcome-top select{min-width:130px;background:#101010;border:1px solid var(--border);border-radius:8px;color:var(--text);padding:9px}
+@media(max-width:600px){.welcome-top{right:24px;top:16px}.welcome-shell>.brand-mark{margin-top:42px}}

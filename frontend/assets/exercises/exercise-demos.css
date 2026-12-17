@@ -1,0 +1,36 @@
+/* FITTRACK movement demonstration: high-contrast illustrated body with highlighted working muscles. */
+.exercise-demo{overflow:hidden;border:1px solid var(--border);border-radius:16px;background:radial-gradient(ellipse at 50% 42%,#29221e 0,#151311 62%,#101010 100%);color:var(--orange);min-width:0;box-shadow:inset 0 1px 0 rgba(255,255,255,.035)}
+.exercise-demo-svg{display:block;width:100%;height:auto;max-height:230px;color:var(--orange);padding:4px 8px}
+.demo-pose{color:#e8cbb5;filter:drop-shadow(0 3px 2px rgba(0,0,0,.4))}
+.demo-pose line{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.demo-limb{stroke:#d9bda9;stroke-width:15}
+.demo-muscle{stroke:#f04b42;stroke-width:6;opacity:.94}
+.demo-far-limb{opacity:.7}
+.demo-far-limb.demo-muscle{stroke:#c83e39;opacity:.78}
+.demo-neck{stroke-width:11}
+.demo-torso{stroke-width:23}
+.demo-torso.demo-muscle{stroke:#ef554b;stroke-width:9;opacity:.85}
+.demo-arm,.demo-thigh{stroke-width:17}
+.demo-arm.demo-muscle,.demo-thigh.demo-muscle{stroke-width:7}
+.demo-forearm,.demo-calf{stroke-width:12}
+.demo-forearm.demo-muscle,.demo-calf.demo-muscle{stroke-width:4}
+.demo-head{fill:#e9d4c5;stroke:#9b7564;stroke-width:2}
+.demo-joint{fill:#f4d7c2;stroke:#a77b68;stroke-width:1.5}
+.demo-body-shadow{fill:#000;opacity:.16}
+.demo-floor{stroke:#62564f;stroke-width:2}
+.demo-equipment{stroke:#c4c4c4;stroke-width:6;stroke-linecap:round}
+.demo-bench{fill:none;stroke:#91877f;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.demo-band{fill:none;stroke:#75b9ff;stroke-width:3;stroke-dasharray:4 3}
+.demo-weight{fill:#aeb5bd;stroke:#e6e6e6;stroke-width:2}
+.demo-weight path{stroke:#e6e6e6;stroke-width:4}
+.demo-arrow{fill:none;stroke:#ff8a32;stroke-width:3;stroke-dasharray:5 5}
+.demo-stage{fill:#e5d9d0;font-size:12px;font-family:inherit;font-weight:700}
+.demo-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 12px;color:var(--text);border-top:1px solid var(--border);font-size:12px;background:rgba(0,0,0,.18)}
+.demo-controls button{border:1px solid #39312d;border-radius:9px;background:#211d1a;color:var(--text);padding:8px 11px;min-height:36px;cursor:pointer;transition:border-color .18s ease,background .18s ease,color .18s ease}
+.demo-controls button:hover,.demo-controls button:focus-visible{border-color:var(--orange);color:var(--orange);outline:none}
+.demo-controls .demo-play{background:var(--orange);color:#17110c;border-color:var(--orange);font-weight:800}
+.demo-controls label{display:flex;align-items:center;gap:5px;margin-left:auto;color:var(--muted)}
+.demo-controls input{accent-color:var(--orange)}
+.demo-missing{padding:18px;color:var(--muted);font-size:13px}
+@media(prefers-reduced-motion:reduce){.exercise-demo *{scroll-behavior:auto!important;transition:none!important}}
+@media(max-width:600px){.demo-controls{gap:6px;padding:8px}.demo-controls button{padding:7px 8px}.exercise-demo-svg{max-height:190px}}

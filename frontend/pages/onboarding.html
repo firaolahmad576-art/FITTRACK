@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personalize FITTRACK</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/auth.css">
+  <link rel="stylesheet" href="/css/onboarding-enhancements.css">
+</head>
+<body class="auth-page">
+  <main class="auth-card onboarding-card">
+    <a class="brand-mark" href="/">FIT<span>TRACK</span></a>
+    <div class="onboarding-heading">
+      <p class="eyebrow">YOUR PLAN STARTS HERE</p>
+      <h1>Personalize your training</h1>
+      <div class="onboarding-progress" aria-label="Onboarding progress">
+        <div id="onboarding-progress-bar"></div>
+      </div>
+      <p id="onboarding-step-label" class="muted" aria-live="polite"></p>
+    </div>
+    <form id="onboarding-form">
+      <section class="onboarding-step" data-title="Fitness level">
+        <fieldset>
+          <legend>What is your current fitness level?</legend>
+          <label class="choice-card"><input type="radio" name="fitnessLevel" value="Beginner" checked><span><strong>Beginner</strong><small>New to regular training or building a foundation.</small></span></label>
+          <label class="choice-card"><input type="radio" name="fitnessLevel" value="Intermediate"><span><strong>Intermediate</strong><small>Comfortable with consistent training and common movements.</small></span></label>
+          <label class="choice-card"><input type="radio" name="fitnessLevel" value="Advanced"><span><strong>Advanced</strong><small>Experienced and ready for more structured training.</small></span></label>
+        </fieldset>
+      </section>
+
+      <section class="onboarding-step" data-title="Training style" hidden>
+        <fieldset>
+          <legend>What kind of training do you enjoy?</legend>
+          <label><input type="checkbox" name="training" value="Gym"> Gym</label>
+          <label><input type="checkbox" name="training" value="Calisthenics"> Calisthenics</label>
+          <label><input type="checkbox" name="training" value="Home workouts"> Home workouts</label>
+          <label><input type="checkbox" name="training" value="Bodyweight training"> Bodyweight training</label>
+          <label><input type="checkbox" name="training" value="Mixed training"> Mixed training</label>
+          <label><input type="checkbox" name="training" value="General fitness" checked> General fitness</label>
+        </fieldset>
+      </section>
+
+      <section class="onboarding-step" data-title="Goals" hidden>
+        <fieldset>
+          <legend>What would you like to work towards?</legend>
+          <label><input type="checkbox" name="goals" value="General fitness" checked> General fitness</label>
+          <label><input type="checkbox" name="goals" value="Strength"> Strength</label>
+          <label><input type="checkbox" name="goals" value="Endurance"> Endurance</label>
+          <label><input type="checkbox" name="goals" value="Athletic performance"> Athletic performance</label>
+          <label><input type="checkbox" name="goals" value="Calisthenics skills"> Calisthenics skills</label>
+          <label><input type="checkbox" name="goals" value="Consistency"> Consistency</label>
+          <label><input type="checkbox" name="goals" value="Mobility"> Mobility</label>
+        </fieldset>
+      </section>
+
+      <section class="onboarding-step" data-title="Availability" hidden>
+        <label>How many days per week can you train?
+          <select name="daysPerWeek">
+            <option value="1">1 day</option><option value="2">2 days</option><option value="3" selected>3 days</option>
+            <option value="4">4 days</option><option value="5">5 days</option><option value="6">6 days</option><option value="7">7 days</option>
+          </select>
+        </label>
+        <label>How much time can you spend per session?
+          <select name="sessionMinutes">
+            <option value="20">About 20 minutes</option><option value="30">About 30 minutes</option>
+            <option value="45" selected>About 45 minutes</option><option value="60">About 60 minutes</option>
+            <option value="75">About 75 minutes</option><option value="90">About 90 minutes</option>
+          </select>
+        </label>
+        <fieldset class="preferred-days">
+          <legend>Preferred training days (optional)</legend>
+          <div class="weekday-choices">
+            <label><input type="checkbox" name="preferredDays" value="1"> Monday</label>
+            <label><input type="checkbox" name="preferredDays" value="2"> Tuesday</label>
+            <label><input type="checkbox" name="preferredDays" value="3"> Wednesday</label>
+            <label><input type="checkbox" name="preferredDays" value="4"> Thursday</label>
+            <label><input type="checkbox" name="preferredDays" value="5"> Friday</label>
+            <label><input type="checkbox" name="preferredDays" value="6"> Saturday</label>
+            <label><input type="checkbox" name="preferredDays" value="0"> Sunday</label>
+          </div>
+          <small class="muted">If none are selected, sessions are balanced across the week.</small>
+        </fieldset>
+      </section>
+
+      <section class="onboarding-step" data-title="Equipment" hidden>
+        <fieldset>
+          <legend>What equipment can you use?</legend>
+          <label><input type="checkbox" name="equipment" value="No equipment" checked> No equipment</label>
+          <label><input type="checkbox" name="equipment" value="Dumbbells"> Dumbbells</label>
+          <label><input type="checkbox" name="equipment" value="Barbell"> Barbell</label>
+          <label><input type="checkbox" name="equipment" value="Bench"> Bench</label>
+          <label><input type="checkbox" name="equipment" value="Resistance bands"> Resistance bands</label>
+          <label><input type="checkbox" name="equipment" value="Pull-up bar"> Pull-up bar</label>
+          <label><input type="checkbox" name="equipment" value="Gym machines"> Gym machines</label>
+          <label><input type="checkbox" name="equipment" value="Gym equipment"> Gym equipment</label>
+        </fieldset>
+        <label>Other equipment (optional)<input name="otherEquipment" maxlength="100" placeholder="e.g. kettlebell"></label>
+        <label>Movements you prefer to avoid (optional)<textarea name="movementLimitations" rows="2" maxlength="300" placeholder="List movements, separated by commas"></textarea></label>
+        <small class="muted">No medical details needed. This is only used to filter your generated exercises.</small>
+      </section>
+
+      <section class="onboarding-step" data-title="Review" hidden>
+        <h2>Review your preferences</h2>
+        <dl id="onboarding-review" class="onboarding-review"></dl>
+        <button type="button" class="text-button" data-edit="1">Edit training style</button>
+        <button type="button" class="text-button" data-edit="2">Edit goals</button>
+        <button type="button" class="text-button" data-edit="3">Edit availability</button>
+        <button type="button" class="text-button" data-edit="4">Edit equipment</button>
+      </section>
+
+      <p id="onboarding-error" class="form-error" role="alert"></p>
+      <div class="form-actions onboarding-actions">
+        <button type="button" id="skip-onboarding" class="text-button">Use recommended defaults</button>
+        <button type="button" id="onboarding-back" class="button secondary" hidden>Back</button>
+        <button type="button" id="onboarding-next" class="button primary">Continue</button>
+      </div>
+    </form>
+    <section id="plan-generation" class="plan-generation" aria-live="polite" hidden>
+      <div id="plan-generation-content"></div>
+    </section>
+  </main>
+  <script src="/js/i18n.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/onboarding.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create account | FITTRACK</title><link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/auth.css">
+</head>
+<body class="auth-page">
+  <main class="auth-card">
+    <a class="brand-mark" href="/">FIT<span>TRACK</span></a>
+    <h1>Create your account</h1>
+    <form id="register-form">
+      <label>Name<input type="text" name="name" autocomplete="name" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required></label>
+      <label>Password<input type="password" name="password" minlength="8" autocomplete="new-password" required></label>
+      <label>Confirm password<input type="password" name="confirmPassword" minlength="8" autocomplete="new-password" required></label>
+      <p id="auth-error" class="form-error" role="alert"></p>
+      <button class="button primary" type="submit">Create Account</button>
+    </form>
+    <p>Already have an account? <a href="/pages/login.html">Login</a></p>
+  </main>
+  <script src="/js/i18n.js"></script><script src="/js/api.js"></script><script src="/js/auth.js"></script>
+</body>
+</html>
